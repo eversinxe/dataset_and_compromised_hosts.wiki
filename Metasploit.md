@@ -9,3 +9,6 @@ mfsupdate - This will up date it to the latest version
 
 mfsconsole - to open up metasploit
 
+### Exploits
+1. https://medium.com/@leandro.almeida/hack-windows-10-with-metasploit-329c283db99a 
+
