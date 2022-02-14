@@ -4,7 +4,7 @@
 
 mfsupdate - This will up date it to the latest version
 
-         If the above command doesn't work use "apt update" as root
+> If the above command doesn't work use "apt update" as root
 
 
 mfsconsole - to open up metasploit
