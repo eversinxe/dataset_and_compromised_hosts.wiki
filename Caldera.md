@@ -20,6 +20,7 @@ This will start the server that can be access from going to the web browser and 
 The default log in is admin/admin
 
 ### Deploying First Agent
+***
 
 Start the caldera server using the above command and navigate to it on the web browser
 
@@ -44,6 +45,7 @@ run the script and wait a bit for it to finish
 Once its done you should be able to see that it connected back to the caldera host computer under the agents tab and it should be "alive, trusted"
 
 ### Creating a custom ability
+***
 
 First run the code on the victim system first to make sure it works the code can be found from https://docs.google.com/document/d/1wvIqOVCpvhxgDQOw9DXJuiM8I2aW6UW3DkzaslKqKH4/edit (all the way at the bottom the "Setting Legal Warning abilities Text")
 
@@ -66,6 +68,7 @@ Lastly give it a proper timeout
 If done correctly you should be able to find it by searching for it in the abilities tab
 
 ### Creating an adversary
+***
 
 Click on "+ New" and fill in the Name and Description fields
 
@@ -80,6 +83,7 @@ You can add as much abilities as you desire just make sure to save the profile o
 In addition you can change the order in which your abilities will operate but dragging them up or down
 
 ### Creating an operation
+***
 
 When you have all your abilities in your adversary you are ready to create an operation
 
