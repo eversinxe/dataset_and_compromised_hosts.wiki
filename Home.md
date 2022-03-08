@@ -1,4 +1,4 @@
-Welcome to the dataset_and_compromised_hosts wiki!
+Welcome to the Threat Emulation/Creating Compromised Hosts wiki!
 
 - [[References]]
 
