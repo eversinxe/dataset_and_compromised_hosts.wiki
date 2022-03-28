@@ -1,1 +1,3 @@
 This ransomware was the first one that I looked at with the help of Duane to emulate on a host and image it for others to use. To recreate it I used this Threat Intelligence Report: https://www.cert.ssi.gouv.fr/uploads/CERTFR-2020-CTI-003.pdf this was in conjunction with the videos that Duane created for another course and those could be found here: https://docs.google.com/document/d/1wvIqOVCpvhxgDQOw9DXJuiM8I2aW6UW3DkzaslKqKH4/edit 
+
+In addition I created a script, [[step1.ps1]] which is referenced in the Threat Intelligence Report to aid the authenticity of the emulation.
