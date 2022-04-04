@@ -9,7 +9,7 @@ Things to look in to regarding the Pay2Key Ransomware: https://research.checkpoi
 - Config.ini *Configuration file that specifies "Server" and "Port"
 	- " [Config]
 
-	    Server = <internal IP address>
+	    Server = "<internal IP address>"
 
 	    Port = 5050"
 
