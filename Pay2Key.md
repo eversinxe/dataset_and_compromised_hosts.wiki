@@ -19,4 +19,4 @@ Things to look in to regarding the Pay2Key Ransomware: https://research.checkpoi
 - Defaults to encrypting files to .enc files
 - The ransomware was updated to remove the files that were created by the attacker and then restart the machine
 - Ransomware may not encrypt offline
-- Ask Duane about RDP emulation accuracy In addition to the lateral movement.
+- Ask Duane about RDP emulation accuracy in addition to the lateral movement.
