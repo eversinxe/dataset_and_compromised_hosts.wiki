@@ -8,11 +8,17 @@ Things to look in to regarding the Pay2Key Ransomware: https://research.checkpoi
 - Cobalt.Client.exe (Pay2Key Ransomware)
 - Config.ini *Configuration file that specifies "Server" and "Port"
 	- " [Config]
+
 	    Server = <internal IP address>
+
 	    Port = 5050"
+
 			The ransomware has a parameter called "--config [path]" 
+
 			the file path to the config file would be used as the parameter
+
 			to specify the IP and Port number
+
 - Ransomware was executed from: C:\Windows\Temp\[organization-name]tmp\Cobalt.Client.exe
 - Uses third party libraries "Boost"
 - Used message handler
