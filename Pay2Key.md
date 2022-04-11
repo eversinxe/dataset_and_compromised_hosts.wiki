@@ -3,7 +3,7 @@ This page will contain information on the Pay2Key Ransomware that has been gathe
 
 Things to look in to regarding the Pay2Key Ransomware: https://research.checkpoint.com/2020/ransomware-alert-pay2key/ 
 
-- psexec.exe
+- psexec
 - ConnectPC.exe
 - Cobalt.Client.exe (Pay2Key Ransomware)
 - Config.ini *Configuration file that specifies "Server" and "Port"
