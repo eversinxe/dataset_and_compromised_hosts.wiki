@@ -32,7 +32,7 @@ Things to look in to regarding the Pay2Key Ransomware: https://research.checkpoi
 
 #### Setup
 
-Create Cobalt.Client.exe on Linux machine using p2exe(program that compiles PowerShell scripts to executables)
+Create Cobalt.Client.exe on Linux machine using ps2exe(program that compiles PowerShell scripts to executables)
 
 On a Windows System, download psexec and the Cobalt.Client.exe file
 
