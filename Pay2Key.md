@@ -42,4 +42,4 @@ Executing Attack:
 
 2. Use psexec to login to another windows machine (on the same network as the proxy machine). This will emulate the lateral movement.
 
-3. Then on the proxy Windows machine, use psexec to copy the Cobalt.Client.exe file on the other Windows system(s).  Then, execute the malware on that system that the file was just sent to. 
+3. Then on the proxy Windows machine, use psexec to execute the Cobalt.Client.exe file on the other Windows system(s). 
