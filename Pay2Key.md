@@ -19,7 +19,7 @@ Things to look in to regarding the Pay2Key Ransomware: https://research.checkpoi
 
 			to specify the IP and Port number
 
-- Ransomware was executed from: C:\Windows\Temp\[organization-name]tmp\Cobalt.Client.exe
+- Ransomware was executed from: C:\ Windows\ Temp\ [organization-name]tmp\ Cobalt.Client.exe
 - Uses third party libraries "Boost"
 - Used message handler
 - Defaults to encrypting files to .enc files
