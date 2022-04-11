@@ -25,4 +25,21 @@ Things to look in to regarding the Pay2Key Ransomware: https://research.checkpoi
 - Defaults to encrypting files to .enc files
 - The ransomware was updated to remove the files that were created by the attacker and then restart the machine
 - Ransomware may not encrypt offline
-- Ask Duane about RDP emulation accuracy, RSA/AES encryption and the lateral movement.
+
+
+### Plan:
+
+
+#### Setup
+
+Create Cobalt.Client.exe on Linux machine using p2exe(program that compiles PowerShell scripts to executables)
+
+On a Windows System, download psexec and the Cobalt.Client.exe file
+
+Executing Attack:
+
+1. From the Linux system, use Remmina to RDP to the Windows Machine. 
+
+2. Use psexec to login to another windows machine (on the same network as the proxy machine). This will emulate the lateral movement.
+
+3. Then on the proxy Windows machine, use psexec to copy the Cobalt.Client.exe file on the other Windows system(s).  Then, execute the malware on that system that the file was just sent to. 
