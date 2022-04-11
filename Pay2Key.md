@@ -1,4 +1,4 @@
-This page will contain information on the Pay2Key Ransomware and questions I have on how to emulate it.
+This page will contain information on the Pay2Key Ransomware that has been gathered for Threat Intelligence Reports and The plan to execute the attack.
 
 
 Things to look in to regarding the Pay2Key Ransomware: https://research.checkpoint.com/2020/ransomware-alert-pay2key/ 
