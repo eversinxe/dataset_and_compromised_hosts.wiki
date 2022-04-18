@@ -43,3 +43,21 @@ Executing Attack:
 2. Use psexec to login to another windows machine (on the same network as the proxy machine). This will emulate the lateral movement.
 
 3. Then on the proxy Windows machine, use psexec to execute the Cobalt.Client.exe file on the other Windows system(s). 
+
+### Outcome so far
+
+I had to do a lot of research on how to get the psexec to work correctly. I saw a ton of troubleshooting to fix it, I seemingly tried everything under the sun to get it work to no avail.
+
+However I was able to get the ransomware file to temporarily exist on the system by using:
+
+psexec \\IP_ADDRESS -c "C:\File\Path\To\Ransomware\file" 
+
+Then it would be stuck and I wouldn't be able to interact with it because if I did the ransomware file would delete itself from the system.
+
+So I had to open another cmd and run:
+
+psexec \\IP_ADDRESS -i -u USERNAME -p PASSWORD cmd
+
+to open a cmd on the remote host and navigate to the file path of the ransomware file and execute it
+
+Unfortunately something happened in transit that cause the file to no operate correctly. It would create the message on the Desktop but it would no change the file extensions in the documents folder. I am not sure why, because I have used that same file in the past on other systems and it worked like a charm.
