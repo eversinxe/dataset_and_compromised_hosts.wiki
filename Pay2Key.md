@@ -44,6 +44,10 @@ Executing Attack:
 
 3. Then on the proxy Windows machine, use psexec to execute the Cobalt.Client.exe file on the other Windows system(s). 
 
+#### Cobalt.Client.exe
+
+[[/Pictures/Pay2Keypng.PNG]]
+
 ### Outcome 
 
 I had to do a lot of research on how to get the psexec to work correctly. I saw a ton of troubleshooting to fix it, I seemingly tried everything under the sun to get it work to no avail.
