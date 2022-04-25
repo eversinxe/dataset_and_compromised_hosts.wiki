@@ -46,7 +46,7 @@ Executing Attack:
 
 #### Cobalt.Client.exe
 
-
+[[/Pay2Keypng.PNG|alt=Pay2key]]
 
 ![Pay2Key](Pay2Keypng.PNG)
 
