@@ -62,6 +62,8 @@ to open a cmd on the remote host and navigate to the file path of the ransomware
 
 Unfortunately something happened in transit that cause the file to no operate correctly. It would create the message on the Desktop but it would no change the file extensions in the documents folder. I am not sure why, because I have used that same file in the past on other systems and it worked like a charm.
 
+Update: this issue was cause by Windows defender, once the command to turn it off was added to the code it worked as intended.
+
 https://www.lifewire.com/disable-uac-in-windows-10-5113191 
 
 https://www.brandonmartinez.com/2013/04/24/resolve-access-is-denied-using-psexec-with-a-local-admin-account/
