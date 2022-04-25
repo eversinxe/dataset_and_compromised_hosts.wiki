@@ -46,9 +46,7 @@ Executing Attack:
 
 #### Cobalt.Client.exe
 
-[[Pay2Keypng.PNG|alt=Pay2key]]
-
-![image](Pay2Keypng.PNG)
+![image](https://github.com/eversinxe/dataset_and_compromised_hosts/blob/40eba4471dc70c06785bae966ab2554b1defb52e/Pay2Keypng.PNG)
 
 ### Outcome 
 
