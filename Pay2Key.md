@@ -48,6 +48,8 @@ Executing Attack:
 
 [[/Pay2Keypng.PNG]]
 
+![text](Pay2Keypng.PNG)
+
 ### Outcome 
 
 I had to do a lot of research on how to get the psexec to work correctly. I saw a ton of troubleshooting to fix it, I seemingly tried everything under the sun to get it work to no avail.
