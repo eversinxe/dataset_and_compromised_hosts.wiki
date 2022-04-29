@@ -68,6 +68,8 @@ Unfortunately something happened in transit that cause the file to no operate co
 
 Update: this issue was cause by Windows defender, once the command to turn it off was added to the code it worked as intended.
 
+If you continue to have problems, check out the links below. They offered possible solutions for why psexec might not be working correctly.
+
 https://www.lifewire.com/disable-uac-in-windows-10-5113191 
 
 https://www.brandonmartinez.com/2013/04/24/resolve-access-is-denied-using-psexec-with-a-local-admin-account/
