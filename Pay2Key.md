@@ -46,7 +46,7 @@ Executing Attack:
 
 #### Cobalt.Client.exe
 
-![image](https://github.com/eversinxe/dataset_and_compromised_hosts/blob/40eba4471dc70c06785bae966ab2554b1defb52e/Pay2Keypng.PNG)
+![image](https://github.com/eversinxe/dataset_and_compromised_hosts/blob/068e78913edde96c18e8b360f977f304214daefb/pay2key.PNG)
 
 ### Outcome 
 
