@@ -5,7 +5,7 @@ Things to look in to regarding the Pay2Key Ransomware: https://research.checkpoi
 
 - psexec
 - ConnectPC.exe
-- Cobalt.Client.exe (Pay2Key Ransomware)
+- [Colbalt.Client.exe](https://github.com/eversinxe/dataset_and_compromised_hosts/blob/main/Cobalt.Client.exe)(Pay2Key Ransomware)
 - Config.ini *Configuration file that specifies "Server" and "Port"
 	- " [Config]
 
